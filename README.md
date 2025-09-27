@@ -370,6 +370,72 @@ Os releases acontecem **ao fim de cada sprint**.
 - Releases previsíveis e organizados.
 - Hotfixes rápidos sem comprometer o fluxo principal.
 
+<details>
+  <summary><strong>📌 Padrão de Commits e Branches</strong></summary>
+
+## 1. Padrão de Escrita de Commits
+- Todo o conteúdo deve ser escrito em **letras minúsculas**, exceto os **IDs da Task**.
+- Os **IDs** devem ser separados por espaço.
+
+## 2. Boas Práticas de Commit
+- Prefira realizar **commits pequenos e frequentes**, cada um rastreando a task correspondente.
+- Evite concentrar várias tarefas em um único commit.
+- Escreva a descrição em **português** para manter um padrão.
+
+**Exemplo:**
+git commit "ATHOS-1 feat(autenticação): adicionar endpoint de login"
+
+
+| Tipo     | Descrição                                        | Exemplo                                                                         |
+| -------- | ------------------------------------------------ | ------------------------------------------------------------------------------- |
+| feat     | Novas funcionalidades                            | ATHOS-01 feat(autenticacao): adiciona endpoint de login                         |
+| fix      | Correção de bugs                                 | ATHOS-01 fix(usuario): corrige upload da foto de perfil                         |
+| chore    | Manutenção, sem impacto direto                   | ATHOS-01 chore(deps): atualiza dependências do projeto                          |
+| docs     | Alterações na documentação                       | ATHOS-01 docs(readme): atualiza instruções de instalação                        |
+| style    | Ajustes de formatação, sem alterar comportamento | ATHOS-01 style(css): corrige indentação no main.css                             |
+| refactor | Refatoração de código                            | ATHOS-01 refactor(servico-usuario): remove verificações redundantes             |
+| perf     | Melhorias de desempenho                          | ATHOS-01 perf(api): reduz tempo de resposta do endpoint de busca                |
+| test     | Adição ou ajuste de testes                       | ATHOS-01 test(usuario): adiciona testes unitários                               |
+| build    | Mudanças em build ou dependências externas       | ATHOS-01 build(docker): adiciona configuração Docker                            |
+| ci       | Alterações em CI/CD                              | ATHOS-01 ci(workflow): atualiza workflow do GitHub Actions                      |
+| revert   | Reverter um commit anterior                      | ATHOS-01 revert(auth): reverte "feat(auth): adiciona endpoint de login com JWT" |
+| hotfix   | Correções urgentes em produção                   | ATHOS-01 hotfix(usuario): corrige falha ao registrar usuário                    |
+
+## 4. Padrão de Branches
+Feature Branch é criada a partir da branch principal para desenvolver uma nova funcionalidade ou melhoria.
+Nome da branch: letras minúsculas, iniciando com o ID da Task em maiúsculas, separado por barra (/).
+Descrição: palavras separadas por hífens (-), sem espaços.
+
+Exemplo:
+git checkout -b ATHOS-1/criar-tela-de-login
+
+Fix Branch é criada a partir da branch principal para corrigir um bug ou erro no código.
+Nome da branch: mesmo padrão da feature branch, mas com descrição do ajuste.
+
+Exemplo:
+git checkout -b ATHOS-1/correcao-do-modal-de-cadastro-de-usuario
+git switch -c ATHOS-1/criar-tela-de-login
+
+## 5. Por que seguimos esse padrão?
+
+- Isolamento: alterações em feature ou fix branch ficam separadas da branch principal até estarem finalizadas e aprovadas, evitando impacto no código estável.
+- Colaboração: permite que vários desenvolvedores trabalhem em diferentes funcionalidades e correções ao mesmo tempo, sem conflitos diretos.
+- Controle de qualidade: cada mudança passa por revisão de código e testes antes de ser integrada à branch principal, preservando a estabilidade do projeto.
+
+6. Pull Request
+
+Após concluir a funcionalidade ou correção, abra uma Pull Request (PR) contendo todos os IDs envolvidos (Tasks) e uma descrição detalhada das implementações realizadas.
+A solicitação pode ser feita pelo Jira ou pelo GitHub.
+
+⚠️ Importante: cada tarefa deve ter sua própria Pull Request.
+
+Exemplo:
+- ATHOS-1 Atualiza as tabelas do banco
+
+
+
+
+</details>
 
 
 <h1 id="gear-documentacoes"> 📚  Documentações </h1>
