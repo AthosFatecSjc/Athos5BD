@@ -19,9 +19,10 @@
 
 </p>
 
-<h1 id="busts_in_silhouette-integrantes-da-equipe">👥 Integrantes da Equipe</h1>
+<h1 id="busts_in_silhouette-integrantes-da-equipe">🧑‍💻 Integrantes da Equipe</h1>
 
-![API 5 SEMESTRE](img/equipe.png)
+<img width="800" height="400" alt="Inserir um título" src="https://github.com/user-attachments/assets/4395c592-e098-4291-b18a-9538ea7222bf" />
+
 
 <div align="center">
 
@@ -274,7 +275,7 @@ Visualizar o [Modelo Físico da Sprint 3](/img/)
 - [ ] 04/12 - Feira de Soluções e Apresentação Final API
 
 
-  <h1 id="computer-tecnologias-utilizadas">💻 Tecnologias Utilizadas </h1> 
+<h1 id="computer-tecnologias-utilizadas">💻Tecnologias Utilizadas </h1> 
 
 ### 🔹 Linguagens de Programação
 ![Python](https://img.shields.io/badge/Python-3.6+-blue?logo=python&logoColor=white)
@@ -303,7 +304,75 @@ Visualizar o [Modelo Físico da Sprint 3](/img/)
 ![Figma](https://img.shields.io/badge/Figma-🎨-F24E1E?logo=figma&logoColor=white)
 
 
-  <h1 id="gear-documentacoes"> 📚  Documentações </h1>
+<h1 id="hourglass_flowing_sand-cronograma-da-api">🌿 Estratégia de Branches</h1>
+
+<details>
+  <summary><b>Imagem da estratégia</b></summary>
+
+<img width="1900" height="1010" alt="image" src="https://github.com/user-attachments/assets/61d11f2b-a6f8-4e49-b457-d1c81c8664fc" />
+
+</details>
+
+  #### 1. Cada repositório (**Athos**, **Server** e **Docs**) segue a mesma lógica:
+
+- **feature/\*** → Desenvolvimento de novas funcionalidades  
+- **develop** → Integração contínua de features (ambiente de homologação)  
+- **release** → Versão de entrega para produção. Sempre estável  
+- **hotfix/\*** → Correções urgentes aplicadas diretamente na release  
+
+📌 **Hierarquia (de cima para baixo):**  
+- **release > develop > feature/*
+
+#### 2. Submódulos no Athos
+O repositório **Athos** possui como submódulos os repositórios **Server** e **Docs**.  
+
+O Athos aponta sempre para o **HEAD** das branches correspondentes:
+- Athos **release** ➡️ Submódulos **release**  
+- Athos **develop** ➡️ Submódulos **develop**  
+
+👉 Isso significa que **não é necessário atualizar manualmente o Athos** a cada merge nos submódulos.
+
+#### 3. Fluxo de Trabalho no Server (exemplo prático)
+Se está desenvolvendo no **Server**:
+
+1. Criar uma **branch feature** a partir da **develop**  
+2. Desenvolver a funcionalidade  
+3. Atualizar a sua branch com a **develop** (para evitar conflitos)  
+4. Abrir um **Pull Request (PR)** para a **develop**  
+5. Acompanhar o processo de PR e, se necessário, atualizar sua branch com a **develop** (caso outros PRs sejam mergeados antes)  
+6. Após **2 aprovações**, mergear o código na **develop**  
+
+📌 **Obs.:** O mesmo fluxo vale para outros submódulos (ex: **Docs**).
+
+
+#### 4. Releases
+Os releases acontecem **ao fim de cada sprint**.  
+
+📅 **Ciclo de release mensal:**
+- **Semana 1:** Planning  
+- **Semanas 2 a 4:** Sprint  
+- **Fim da semana 4:** Release  
+
+⚠️ **Importante:**  
+- Se algo não estiver estável, **não deve subir** para a release.  
+- Neste caso, faz-se um **release parcial** (somente o que está pronto) ou **atrasa-se o release**.  
+
+#### 5. Hotfixes
+- Criados a partir da **release** (não da develop).  
+- Após aplicados, são mergeados:
+  - Na própria **release** (correção imediata)  
+  - Na **develop** (para manter sincronizado)  
+
+#### 6. Benefícios da Estratégia
+
+- Clareza no fluxo de integração (cada repo cuida do seu merge).
+- Athos sempre sincronizado com o estado correto dos submódulos.
+- Releases previsíveis e organizados.
+- Hotfixes rápidos sem comprometer o fluxo principal.
+
+
+
+<h1 id="gear-documentacoes"> 📚  Documentações </h1>
    
 <div align="center">
   <p>Caso tenha dúvidas ou queira contribuir rodar o projeto, acesse a documentação completa:</p>
