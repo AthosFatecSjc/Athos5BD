@@ -112,7 +112,6 @@ O ATHOS INSIGHT será uma ferramenta que irá consumir dados diretamente de um s
 | 5.2  | Baixa      | Como Gerente de Projetos, quero cadastrar novos usuários no sistema, para que eles tenham acesso de acordo com seu perfil (Gerente, Líder ou Membro). Essa funcionalidade deve permitir que eu crie, edite, visualize e exclua usuários sempre que necessário, garantindo que cada pessoa tenha o nível de acesso adequado para suas responsabilidades. | -          | 3      |
 
 
-
 <br>
 
 <h1 id="calendar-backlog-das-sprints">📅 Backlog das Sprints</h1> 
