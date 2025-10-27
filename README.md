@@ -108,7 +108,7 @@ O ATHOS INSIGHT será uma ferramenta que irá consumir dados diretamente de um s
 | 4.2  | Média      | Como Gerente de Projetos, quero visualizar a quantidade de issues abertas classificadas por status (aguardando, em andamento, em MR e concluídas), para que eu possa monitorar a evolução do fluxo de trabalho da equipe.                                                                                                                               | 13         | 2      |
 | 4.3  | Média      | Como Gerente de Projetos, quero visualizar a quantidade de bugs reportados, abertos e corrigidos, para avaliar a qualidade do software e identificar áreas críticas.                                                                                                                                                                                    | 13         | 2      |
 | 5.1  | Baixa      | Como Gerente de Projetos, quero visualizar a quantidade de horas utilizadas em cada atividade, para acompanhar o esforço investido e avaliar a eficiência da execução.                                                                                                                                                                                  | -          | 3      |
-| 5.2  | Baixa      | Como Gerente de Projetos, quero cadastrar novos usuários no sistema, para que eles tenham acesso de acordo com seu perfil (Gerente, Líder ou Membro). Essa funcionalidade deve permitir que eu crie, edite, visualize e exclua usuários sempre que necessário, garantindo que cada pessoa tenha o nível de acesso adequado para suas responsabilidades. | -          | 3      |
+| 6.1  | Baixa      | Como Gerente de Projetos, quero cadastrar novos usuários no sistema, para que eles tenham acesso de acordo com seu perfil (Gerente, Líder ou Membro). Essa funcionalidade deve permitir que eu crie, edite, visualize e exclua usuários sempre que necessário, garantindo que cada pessoa tenha o nível de acesso adequado para suas responsabilidades. | -          | 3      |
 
 
 <br>
@@ -257,7 +257,9 @@ Visualizar o [Modelo Físico da Sprint 3](/img/)
 
 <details>
   <summary><strong>Sprint 2</strong></summary>
-  <img width="1589" height="574" alt="image" src="https://github.com/user-attachments/assets/50219b0a-9411-4da1-a6e9-6f52aec2e3a6" />
+  <img width="1590" height="579" alt="image" src="https://github.com/user-attachments/assets/fe5cb895-3e8b-41e4-bc13-eb2a34fba1fb" />
+
+
 
 </details>
 <details>
