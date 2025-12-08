@@ -16,6 +16,7 @@
   <a href="#hourglass_flowing_sand-cronograma-da-api"> Cronograma </a>•
   <a href="#computer-tecnologias-utilizadas"> Tecnologias Utilizadas </a> •
   <a href="#gear-branch"> Estratégia de Branches e Padrão de Commit </a> • 
+  <a href="#gear-sonar"> SonarQube </a> •
   <a href="#gear-documentacoes"> Documentações </a> •
 
 </p>
@@ -482,6 +483,16 @@ Exemplo:
 </details>
 
 <br>
+
+
+<h1 id="gear-sonar"> 📚  Monitoramento SonarQube </h1>
+   
+<div align="center">
+  <p>Utilizamos o SonarQube no projeto para analisar automaticamente o código, identificar problemas e manter tudo mais limpo, seguro e padronizado, evitando retrabalho e facilitando a manutenção. Acesse a documentação completa em:</p>
+  <a href="https://sonarcloud.io/project/overview?id=AthosFatecSjc_server" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/SonarCloud-181717?style=for-the-badge&logo=sonarcloud" alt="SonarCloud">
+  </a>
+</div>
 
 <h1 id="gear-documentacoes"> 📚  Documentações </h1>
    
